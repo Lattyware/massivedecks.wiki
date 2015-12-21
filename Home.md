@@ -1,1 +1,1 @@
-Welcome to the massivedecks wiki!
+This wiki is here to aid those looking to contribute to Massive Decks.

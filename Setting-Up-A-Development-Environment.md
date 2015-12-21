@@ -33,4 +33,4 @@ Now you can run the server.
 * With Activator: Run `activator ui`, once it's running it should launch a browser, open the server directory as a project (same deal with downloading and installing dependencies, may take some time) - once it's all done, you can go to the run tab and run the server, once it's running it should give you a link to your local instance of MassiveDecks. Activator will watch for changes and redeploy as needed.
 * Without Activator: You will need to install and run [SBT](http://www.scala-sbt.org/) in the server directory.
 
-You should now be up and running with a development environment for Massive Decks. If anything has gone wrong, check the troubleshooting page.
+You should now be up and running with a development environment for Massive Decks. If anything has gone wrong, check [the troubleshooting page](https://github.com/Lattyware/massivedecks/wiki/Troubleshooting).

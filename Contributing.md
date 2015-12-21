@@ -13,6 +13,7 @@ If you are unsure what you can do, please check [the list of open issues](https:
 Not sure what to work on?
 * [Any marked with the 'help wanted' flag](https://github.com/Lattyware/massivedecks/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3A%22help+wanted%22) would be particularly useful.
 * If are design focused there may be [graphics and style issues](https://github.com/Lattyware/massivedecks/labels/style) tagged.
+* The issues are assigned milestones for priority - if possible, try to work on earlier (alpha -> beta -> 1.0 -> nice-to-have) issues first.
 * If you are unsure what an issue is about, feel free to ask for clarification. Likewise if this is your first contribution and you'd like some help getting started.
 
 If you are working on something, please make note of it on the issue, so no one else picks it up.

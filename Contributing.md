@@ -1,6 +1,6 @@
 # Submitting bugs and feature requests
 
-To submit bugs and feature requests, please create an issue on this project. Please try to include all the relevant information you can, particularly the steps you took to see the bug.
+To submit bugs and feature requests, please [create an issue on this project](https://github.com/Lattyware/massivedecks/issues/new). Please try to include all the relevant information you can, particularly the steps you took to see the bug.
 
 # Contributing Code
 

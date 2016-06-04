@@ -26,7 +26,7 @@ The first thing to do will be to [fork this repository](https://help.github.com/
 
 The first thing you will want to do is compile the Elm code so you have a UI. 
 * With gulp: Run `gulp` in the project directory to compile. Running `gulp watch` will try to compile any time an Elm source file is saved.
-* Without gulp: Run `elm make client/src/MassiveDecks/Main.elm --output server/public/javascripts/Main.js` in that directory each time you want to compile.
+* Without gulp: Run `elm make client/src/MassiveDecks.elm --output public/javascripts/MassiveDecks.js` in that directory each time you want to compile.
 The first compilation will include downloading and installing libraries the project depends on, so it may take a bit of time.
 
 Now you can run the server.

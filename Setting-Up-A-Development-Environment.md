@@ -18,7 +18,7 @@ There are some other tools that will make things a lot easier:
 
 * [Atom](https://atom.io/) - an editor that has, in my experience, the best support for Elm. Go to the install tab in settings to install the language-elm package. It's also pretty good for HTML (built-in)/JS (built-in)/LESS (the language-less package).
 
-* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) - Unfortunately the Activator doesn't handle Elm compilation. There is a gulp script in the project root which will allow you to automatically compile the elm code whenever you make a change. Gulp can be installed via [the node js package manager, npm](https://nodejs.org/en/).
+* [Gulp](https://github.com/gulpjs/gulp/blob/master/docs/getting-started.md) - Unfortunately the Activator doesn't handle Elm compilation. There is a gulp script in the project root which will allow you to automatically compile the elm code whenever you make a change. Gulp can be installed via [the node js package manager, npm](https://nodejs.org/en/). You will need to install `gulp-elm` and `gulp-util`.
 
 # Getting Running
 

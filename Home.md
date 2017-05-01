@@ -1,5 +1,10 @@
-This wiki is here to aid those looking to contribute to Massive Decks. Playing the actual game should be easy enough - if you are having problems, it's probably a bug - [please raise an issue](https://github.com/Lattyware/massivedecks/issues/new).
+If you wish to play the game:
+  * You can try Massive Decks on [our hosted instance](https://massivedecks.herokuapp.com/). This may take a short time to load initially, but should work fine after that.
+  * You can [[deploy your own copy|deploying]].
 
-* [Contributing](https://github.com/Lattyware/massivedecks/wiki/Contributing)
-* [Setting Up A Development Environment](https://github.com/Lattyware/massivedecks/wiki/Setting-Up-A-Development-Environment)
-* [Troubleshooting](https://github.com/Lattyware/massivedecks/wiki/Troubleshooting)
+Playing the actual game should be easy enough - if you are having problems, it's probably a bug - [please raise an issue](https://github.com/Lattyware/massivedecks/issues/new).
+
+If you are looking to develop and contribute to Massive Decks, there are resources here:
+  * [[Contributing]]
+  * [[Setting Up A Development Environment]]
+  * [[Troubleshooting]]

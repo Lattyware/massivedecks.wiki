@@ -1,11 +1,21 @@
-Deploying Massive Decks shouldn't be too hard. The quickest and easiest way is to deploy to Heroku, as we do for our hosted instance at [https://massivedecks.herokuapp.com/](https://massivedecks.herokuapp.com/). You can, however, deploy Massive Decks anywhere that can host the scala application.
+# Configuration
 
-## Deploying to Heroku.
+The configuration file is [`config.json5`](https://github.com/Lattyware/massivedecks/blob/v2/server/config.json5) and should be well documented on the options contained. The defaults should be reasonable, except in a live environment you will need to set `secret` to a real value. You can run `npm run generate-secret` in the server project to generate an appropriate value.
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Lattyware/massivedecks)
+# Application
 
-Press the button! This will take you to Heroku. You will need to change the `MD_HOST` configuration variable, to match the domain people will use to access your copy of Massive Decks. If you set up your own URL, use that, if you are using Heroku's default, this will be `yourappname.herokuapp.com` - where `yourappname` is the value you give for the _App Name_ field above the configuration variables. If you don't give one, Heroku will auto-generate that name, and you will need to look up the name used and then edit the `MD_HOST` configuration value afterwards in _Settings -> Config Variables_ on the app.
+## Docker
 
-## Deploying to other environments.
+The quickest and easiest way to deploy a build of Massive Decks is to use [the docker images](https://hub.docker.com/u/massivedecks).
 
-If you want to deploy elsewhere, you will need to deploy [the Play Framework](https://www.playframework.com/documentation/2.5.x/Deploying). You will also need to compile the elm application (`elm make client/src/MassiveDecks.elm --output public/javascripts/MassiveDecks.js`).
+The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/v2/docker-compose.yml) which can be used very simply to deploy the game: simply run `docker-compose up`.
+
+If you want to build your own deployment, you can use the two `Dockerfile`s to build your own images then deploy those in the same way.
+
+## Manually
+
+There are two core components to Massive Decks - the client and the server. The server is an node application. To build it do `npm run build` in the server application. Then you can then take the compiled application in `dist` and run `node index.js`. Note that this server is not intended to be public-facing. You should always have a more robust reverse-proxy in front of it.
+
+The client is an Elm application. This can again be built with `npm run build`. The result will be static files in `dist` you must then serve.
+
+In general, you can kill two birds with one stone and serve the static files while reverse proxying the game server with the same public web server. See [`nginx.conf`](https://github.com/Lattyware/massivedecks/blob/v2/client/nginx.conf) in the client project for an example of how [nginx](https://www.nginx.com/) can be configured for this task - it should be easy enough to adapt for other servers.

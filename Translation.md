@@ -1,10 +1,14 @@
-# Specific Terms
+# Translation
+
+Every string (bit of text) in the application is defined and described in [`client/src/elm/MassiveDecks/Strings.elm`](https://github.com/Lattyware/massivedecks/blob/v2/client/src/elm/MassiveDecks/Strings.elm). Translating the application involves providing a translated version of each string.
+
+## Specific Terms
 
 Note the difference between "Players" and "Users". Players play the game, users includes both players and spectators, and is the more general term.
 
 A play code is a Cardcast-specific thing that specifies a deck on their platform, and is not the same thing as a game code, which allows a user to join a game in Massive Decks.
 
-# Unicode
+## Unicode
 
 Please use unicode characters as appropriate. E.g: the em-dash (—) (which is particularly awkward to notice in monospaced fonts, real quotes (“”), apostrophes (’) and ellipsis (…).
 
@@ -13,7 +17,7 @@ Likewise, unicode offers us valuable hinting tools to control hyphenation and li
 * A unicode zero-width space (`\u{200B}`) can do the same thing without a hyphen (hyphens should be preferred, however, assuming that is true for the language generally).
 * For the reverse (no line breaking between words), use a unicode non-breaking space (`\u{00A0}`).
 
-# Making Changes
+## Making Changes
 
 Before getting to deep into the details: adding the translation to the game itself is somewhat technical. If you struggle with it, please feel free to make a bug and get a developer to help you—you can do the translation itself more simply and a developer can do the work of adding the translation, and skip this section.
 

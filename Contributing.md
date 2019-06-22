@@ -2,6 +2,10 @@
 
 To submit bugs and feature requests, please [create an issue on this project](https://github.com/Lattyware/massivedecks/issues/new). Please try to include all the relevant information you can, particularly the steps you took to see the bug.
 
+# Translation
+
+Please see [the translation guide](https://github.com/Lattyware/massivedecks/wiki/Translation) if you would like to help translate Massive Decks.
+
 # Contributing Code
 
 First of all, we welcome contributions, so please don't be intimidated by the project. If you'd like to begin contributing, just give it a go, and feel free to ask questions on issues if you are unsure.

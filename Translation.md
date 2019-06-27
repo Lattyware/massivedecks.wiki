@@ -12,7 +12,7 @@ A play code is a Cardcast-specific thing that specifies a deck on their platform
 
 ## Unicode
 
-Please use unicode characters as appropriate. E.g: the em-dash (—) (which is particularly awkward to notice in monospaced fonts, real quotes (“”), apostrophes (’) and ellipsis (…).
+Please use unicode characters as appropriate. E.g: the em-dash (—) (which is particularly awkward to notice in monospaced fonts), real quotes (“”), apostrophes (’) and ellipsis (…).
 
 Likewise, unicode offers us valuable hinting tools to control hyphenation and line breaking:
 * A unicode soft hyphen (`\u{00AD}`) indicated a good point in a word to break it if needed.

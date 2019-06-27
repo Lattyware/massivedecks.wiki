@@ -6,6 +6,8 @@ Every string (bit of text) in the application is defined and described in [`clie
 
 Note the difference between "Players" and "Users". Players play the game, users includes both players and spectators, and is the more general term.
 
+In the code, there is a strict distinction between a "Game" (a single game of MD) and a "Lobby" (a room in which players congregate to play one of more games). In the application, we refer to them both as a "game"—it is simpler and users don't really care about the subtle difference in the concepts.
+
 A play code is a Cardcast-specific thing that specifies a deck on their platform, and is not the same thing as a game code, which allows a user to join a game in Massive Decks.
 
 ## Unicode

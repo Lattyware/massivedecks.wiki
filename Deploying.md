@@ -24,16 +24,16 @@ services:
             - internal
         restart: unless-stopped
 
-client:
-    container_name: client
-    depends_on:
-        - server
-    image: "massivedecks/client:latest"
-    ports:
-        - "80:8080"
-    networks:
-        - internal
-    restart: unless-stopped
+    client:
+        container_name: client
+        depends_on:
+            - server
+        image: "massivedecks/client:latest"
+        ports:
+            - "80:8080"
+        networks:
+            - internal
+        restart: unless-stopped
 ```
 
 And then just do `docker-compose up -d` to run.

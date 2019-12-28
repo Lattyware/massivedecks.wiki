@@ -8,14 +8,48 @@ The configuration file is [`config.json5`](https://github.com/Lattyware/massived
 
 The quickest and easiest way to deploy a build of Massive Decks is to use [the docker images](https://hub.docker.com/u/massivedecks).
 
-The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/v2/docker-compose.yml) which can be used very simply to deploy the game: simply run `docker-compose up`.
+If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks like this:
 
-If you want to build your own deployment, you can use the two `Dockerfile`s to build your own images then deploy those in the same way.
+```yaml
+    version: "3"
+
+    networks:
+        internal:
+
+    services:
+        server:
+            container_name: server
+            image: "massivedecks/server:latest"
+            networks:
+                - internal
+            restart: unless-stopped
+
+    client:
+        container_name: client
+        depends_on:
+            - server
+        image: "massivedecks/client:latest"
+        ports:
+            - "80:8080"
+        networks:
+            - internal
+        restart: unless-stopped
+```
+
+And then just do `docker-compose up -d` to run.
+
+The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/v2/docker-compose.yml) which can be used to build both images from scratch and run them for development.
+
+## Heroku
+
+You can deploy to Heroku with the button below:
+
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://github.com/Lattyware/massivedecks)
 
 ## Manually
 
-There are two core components to Massive Decks - the client and the server. The server is an node application. To build it do `npm run build` in the server application. Then you can then take the compiled application in `dist` and run `node index.js`. Note that this server is not intended to be public-facing. You should always have a more robust reverse-proxy in front of it.
+There are two core components to Massive Decks - the client and the server. The server is an node application. To build it do `npm run build` in the server directory. Then you can then take the compiled application in `dist` and run `node --es-module-specifier-resolution=node index.js`. Note that this server is not intended to be public-facing. You should always have a more robust reverse-proxy in front of it.
 
-The client is an Elm application. This can again be built with `npm run build`. The result will be static files in `dist` you must then serve.
+The client is an Elm application. This can again be built with `npm run build` (this time from the client directory). The result will be static files in `dist` you must then serve.
 
-In general, you can kill two birds with one stone and serve the static files while reverse proxying the game server with the same public web server. See [`nginx.conf`](https://github.com/Lattyware/massivedecks/blob/v2/client/nginx.conf) in the client project for an example of how [nginx](https://www.nginx.com/) can be configured for this task - it should be easy enough to adapt for other servers.
+In general, you can kill two birds with one stone and serve the static files while reverse proxying the game server with the same public web server (this is what the docker images do). See [`nginx.conf`](https://github.com/Lattyware/massivedecks/blob/master/client/nginx.conf) in the client project for an example of how [nginx](https://www.nginx.com/) can be configured for this task - it should be easy enough to adapt for other servers.

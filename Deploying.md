@@ -11,29 +11,29 @@ The quickest and easiest way to deploy a build of Massive Decks is to use [the d
 If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks like this:
 
 ```yaml
-    version: "3"
+version: "3"
 
-    networks:
-        internal:
+networks:
+    internal:
 
-    services:
-        server:
-            container_name: server
-            image: "massivedecks/server:latest"
-            networks:
-                - internal
-            restart: unless-stopped
-
-    client:
-        container_name: client
-        depends_on:
-            - server
-        image: "massivedecks/client:latest"
-        ports:
-            - "80:8080"
+services:
+    server:
+        container_name: server
+        image: "massivedecks/server:latest"
         networks:
             - internal
         restart: unless-stopped
+
+client:
+    container_name: client
+    depends_on:
+        - server
+    image: "massivedecks/client:latest"
+    ports:
+        - "80:8080"
+    networks:
+        - internal
+    restart: unless-stopped
 ```
 
 And then just do `docker-compose up -d` to run.

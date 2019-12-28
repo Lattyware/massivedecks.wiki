@@ -36,7 +36,7 @@ services:
         restart: unless-stopped
 ```
 
-And then just do `docker-compose up -d` to run.
+And then just do `docker-compose up -d` to run. If you want to keep the deployment stable, it would be sensible to specify a specific tag rather than just `latest`.
 
 The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/v2/docker-compose.yml) which can be used to build both images from scratch and run them for development.
 

@@ -2,7 +2,7 @@
 
 Massive Decks has two core components: the server ([TypeScript](https://www.typescriptlang.org/) on [Node.js](https://nodejs.org/en/)) and the client ([Elm](https://elm-lang.org/)). Both are managed using [NPM](https://www.npmjs.com/).
 
-This means the installing Node 11 should be all you need to get going. After that, all other dependencies will be installed with NPM.
+This means the installing Node 13 should be all you need to get going. After that, all other dependencies will be installed with NPM.
 
 # Getting Running
 

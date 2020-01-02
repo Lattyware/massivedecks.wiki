@@ -8,7 +8,7 @@ The configuration file is [`config.json5`](https://github.com/Lattyware/massived
 
 The quickest and easiest way to deploy a build of Massive Decks is to use [the docker images](https://hub.docker.com/u/massivedecks).
 
-If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks like this:
+If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks something like this (you will at least need to change the secret value, see above):
 
 ```yaml
 version: "3"
@@ -20,6 +20,9 @@ services:
     server:
         container_name: server
         image: "massivedecks/server:latest"
+        environment:
+            - NODE_ENV=production
+            - MD_SECRET=CHANGE ME
         networks:
             - internal
         restart: unless-stopped

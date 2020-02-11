@@ -2,6 +2,11 @@
 
 The configuration file is [`config.json5`](https://github.com/Lattyware/massivedecks/blob/v2/server/config.json5) and should be well documented on the options contained. The defaults should be reasonable, except in a live environment you will need to set `secret` to a real value. You can run `npm run generate-secret` in the server project to generate an appropriate value.
 
+There are two implementations for both storage and caching: in-memory and using a PostgreSQL database.
+There are trade-offs to both, but the biggest difference is that with database backing games will survive server restarts. Normally this isn't very important as games are short-lived, but it may be in your case.
+
+Please note that you will need PostgreSQL 12 or newer. If you are using docker to deploy, the `postgres:12` image should do the job well, and Heroku support 12 on their PostgreSQL service.
+
 # Application
 
 ## Docker

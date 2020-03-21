@@ -21,7 +21,7 @@ Likewise, unicode offers us valuable hinting tools to control hyphenation and li
 
 ## Making Changes
 
-Before getting to deep into the details: adding the translation to the game itself is somewhat technical. If you struggle with it, please feel free to make a bug and get a developer to help you—you can do the translation itself more simply and a developer can do the work of adding the translation, and skip this section.
+Before getting to deep into the details: adding the translation to the game itself is somewhat technical. If you struggle with it, please feel free to [make an issue](https://github.com/Lattyware/massivedecks/issues/new) and get a developer to help you. That way, you can do the translation itself more simply and a developer can do the work of adding the translation into the game, skipping this section.
 
 The best way to get started is to copy the [`client/src/MassiveDecks/Languages/En.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings/Languages/En.elm) translation. Add the language to the lists in both [`client/src/MassiveDecks/Languages/Model.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings/Languages/Model.elm) and [`client/src/MassiveDecks/Languages.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings/Languages.elm) (at the top and [at the bottom in `pack`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings/Languages.elm#L162)).
 

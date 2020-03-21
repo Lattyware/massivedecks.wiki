@@ -64,12 +64,17 @@ This should result in a new language that works exactly as English does. You can
 
 In `client/src/MassiveDecks/Languages/EnGB.elm` (replacing `EnGB` with your language):
 
+       module MassiveDecks.Strings.Languages.EnGB exposing (pack) -- Change the last part (EnGB here) to the same as the file name.
+
+       ...
+
        pack : Translation.Pack
        pack =
            { code = "en-GB" -- Change this to the IETF language tag for the language.
            , name = English
            , translate = translate
            }
+
 You will notice that we also need a string describing the language.
 
 In [`client/src/MassiveDecks/Strings.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings.elm):

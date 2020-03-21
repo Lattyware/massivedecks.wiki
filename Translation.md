@@ -62,7 +62,7 @@ In [`client/src/MassiveDecks/Languages.elm`](https://github.com/Lattyware/massiv
 
 This should result in a new language that works exactly as English does. You can now start changing the metadata.
 
-In `client/src/MassiveDecks/Languages/EnGB.elm` (replacing `EnGB` with your language):
+In `client/src/MassiveDecks/Languages/EnGB.elm` (replacing `EnGB` with your language, as noted the best way to create this file is to copy an existing language):
 
        module MassiveDecks.Strings.Languages.EnGB exposing (pack) -- Change the last part (EnGB here) to the same as the file name.
 

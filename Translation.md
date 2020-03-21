@@ -36,6 +36,10 @@ In [`client/src/MassiveDecks/Languages/Model.elm`](https://github.com/Lattyware/
 
 In [`client/src/MassiveDecks/Languages.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings/Languages.elm):
 
+       import MassiveDecks.Strings.Languages.EnGB as EnGBLang -- Add this line.
+
+       ...
+
        languages : List Language
        languages =
            [ En

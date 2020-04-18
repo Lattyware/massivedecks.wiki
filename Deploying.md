@@ -46,7 +46,7 @@ services:
 
 And then just do `docker-compose up -d` to run. If you want to keep the deployment stable, it would be sensible to specify a specific tag rather than just `latest`.
 
-The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/master/docker-compose.yml) which can be used to build both images from scratch and run them for development.
+The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/master/docker-compose.yml) which can be used to build both images from scratch and run them for development. Please do not try and use this for a production deployment, instead use the above that correctly sets `NODE_ENV` and `MD_SECRET`.
 
 ## Heroku
 

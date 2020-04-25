@@ -13,40 +13,9 @@ Please note that you will need PostgreSQL 12 or newer. If you are using docker t
 
 The quickest and easiest way to deploy a build of Massive Decks is to use [the docker images](https://hub.docker.com/u/massivedecks).
 
-If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks something like this (you will at least need to change the secret value, see above):
+If you are happy to use the prebuilt images, you can use a `docker_compose.yml` that looks something like one of the examples in [the deployment folder](https://github.com/Lattyware/massivedecks/tree/master/deployment).
 
-```yaml
-version: "3"
-
-networks:
-    internal:
-
-services:
-    server:
-        container_name: server
-        image: "massivedecks/server:latest"
-        environment:
-            - NODE_ENV=production
-            - MD_SECRET=CHANGE ME
-        networks:
-            - internal
-        restart: unless-stopped
-
-    client:
-        container_name: client
-        depends_on:
-            - server
-        image: "massivedecks/client:latest"
-        ports:
-            - "80:8080"
-        networks:
-            - internal
-        restart: unless-stopped
-```
-
-And then just do `docker-compose up -d` to run. If you want to keep the deployment stable, it would be sensible to specify a specific tag rather than just `latest`.
-
-The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/master/docker-compose.yml) which can be used to build both images from scratch and run them for development. Please do not try and use this for a production deployment, instead use the above that correctly sets `NODE_ENV` and `MD_SECRET`.
+The project contains a [`docker-compose.yml`](https://github.com/Lattyware/massivedecks/blob/master/docker-compose.yml) which can be used to build both images from scratch and run them for development. Please do not try and use this as-is for a production deployment, instead use a setup that at least correctly sets `NODE_ENV` and `MD_SECRET`.
 
 ## Heroku
 

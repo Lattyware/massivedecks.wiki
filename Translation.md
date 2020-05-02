@@ -119,3 +119,13 @@ Note that some arguments are numbers, and these have to be converted to strings:
            [ Text (String.fromInt total) ]
 
 Note this is code, rather than configuration, so complex operations can be performed. `Plural` is an example of this, as is `asWord`. If you are not a programmer, these may be awkward - please feel free to explain the behaviour you need in a bug to get a developer to help out for awkward cases like different grammar rules for plurals, etc...
+
+## Decks
+
+Decks can't be localized as it is unclear how that would function as the game can often rely on wordplay that may not translate. As such, all players in a game must agree on the decks to be used in whatever language they are.
+
+However, it is possible to provide localized versions of decks as different decks, and to suggest appropriate versions in the UI.
+
+Decks present a much harder localization task than the UI: if we look at official Cards Against Humanity localized versions—while some cards are direct translations—a lot of references are replaced with locally appropriate versions. This is most clear in the various English language versions of the game, where the British and Canadian versions have many cards wholesale replaced (CAH claim about 15%). As such, there is a great deal of artistic license to an "accurate" localization.
+
+Decks are stored on the server, not the client, and so use an entirely different system to the UI localization. In general, it is a simpler, easier format. Please see [the built-in decks page](Built-In-Decks) for details on the format.

@@ -100,11 +100,11 @@ All responses should only be capitalized where that capitalization should be for
 
 Examples: 
 
-    - "silence" (no capitalisation is inherent)
-    - "Justin Bieber" (names are always capitalised—at least in English)
-    - "GoGurt®" (use Unicode, not HTML entities or other encoding, name of product is capitalised)
-    - "bees?" (the question mark is an inherent part of the intended card)
-    - "pooping back and forth. Forever" (the start isn't inherently capitalized, and the punctuation is internal)
-    - "owning and operating a Chili’s franchise" (note the use of the unicode `’` over the oft-used `'`).
-    - "the penny whistle solo from “My Heart Will Go On”" (use `“` and `”` rather than escaping `"`)
-    - "AIDS" (capitalisation is inherent)
+ - `"silence"` (no capitalisation is inherent)
+ - `"Justin Bieber"` (names are always capitalised—at least in English)
+ - `"GoGurt®"` (use Unicode, not HTML entities or other encoding, name of product is capitalised)
+ - `"bees?"` (the question mark is an inherent part of the intended card)
+ - `"pooping back and forth. Forever"` (the start isn't inherently capitalized, and the punctuation is internal)
+ - `"owning and operating a Chili’s franchise"` (note the use of the unicode `’` over the oft-used `'`).
+ - `"the penny whistle solo from “My Heart Will Go On”"` (use `“` and `”` rather than escaping `"`)
+ - `"AIDS"` (capitalisation is inherent)

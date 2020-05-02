@@ -76,7 +76,7 @@ In `client/src/MassiveDecks/Languages/EnGB.elm` (replacing `EnGB` with your lang
            , recommended = "cah-base-en" |> BuiltIn.Id |> Source.BuiltIn -- Change this if you add a new built-in deck for the language.
            }
 
-You will notice that we also need a string describing the language.
+You will notice that we also need a string describing the language, and a deck (the Cards Against Humanity base deck) to recommend to users (see the below section on localizing decks)—if there is not a localized deck, you can just continue to recommend the English base deck.
 
 In [`client/src/MassiveDecks/Strings.elm`](https://github.com/Lattyware/massivedecks/blob/master/client/src/elm/MassiveDecks/Strings.elm):
 
@@ -122,7 +122,7 @@ Note this is code, rather than configuration, so complex operations can be perfo
 
 ## Decks
 
-Decks can't be localized as it is unclear how that would function as the game can often rely on wordplay that may not translate. As such, all players in a game must agree on the decks to be used in whatever language they are.
+Decks aren't globally localized as it is unclear how that would function as the game can often rely on wordplay that may not translate. As such, all players in a game must agree on the decks to be used in whatever language they are.
 
 However, it is possible to provide localized versions of decks as different decks, and to suggest appropriate versions in the UI.
 

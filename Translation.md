@@ -73,6 +73,7 @@ In `client/src/MassiveDecks/Languages/EnGB.elm` (replacing `EnGB` with your lang
            { code = "en-GB" -- Change this to the IETF language tag for the language.
            , name = English
            , translate = translate
+           , recommended = "cah-base-en" |> BuiltIn.Id |> Source.BuiltIn -- Change this if you add a new built-in deck for the language.
            }
 
 You will notice that we also need a string describing the language.

@@ -107,4 +107,4 @@ Examples:
  - `"pooping back and forth. Forever"` (the start isn't inherently capitalized, and the punctuation is internal, capitalisation is inherent following that internal punctuation)
  - `"owning and operating a Chili’s franchise"` (note the use of the unicode `’` over the oft-used `'`).
  - `"the penny whistle solo from “My Heart Will Go On”"` (use `“` and `”` rather than escaping `"`)
- - `"AIDS"` (capitalisation is inherent)
+ - `"AIDS"` (capitalisation is inherent to acronyms)

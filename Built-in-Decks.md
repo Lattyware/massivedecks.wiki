@@ -99,6 +99,7 @@ Some things to remember:
 All responses should only be capitalized where that capitalization should be forced, and should only contain punctuation where it is an inherent part of the phrase. The strings should also use unicode for special elements, and no HTML encoding.
 
 Examples: 
+
     - "silence" (no capitalisation is inherent)
     - "Justin Bieber" (names are always capitalised—at least in English)
     - "GoGurt®" (use Unicode, not HTML entities or other encoding, name of product is capitalised)

@@ -1,5 +1,9 @@
 # Built-In Decks
 
+## Make Decks
+
+The simplest way to make and edit decks is using [Make Decks](https://github.com/Lattyware/makedecks), a sister project editor.
+
 ## Format
 
 Built-in decks are stored in the `decks` folder (although this is configurable) and use the `.deck.json5` extension.

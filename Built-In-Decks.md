@@ -37,7 +37,6 @@ Slots can be empty objects, with optional `"style"` and `"transform"` properties
 `"style"` can be one of:
 
   - `"Em"` (emphasised text, i.e: italics)
-  - `"Strong"` (strongly emphasised text, i.e: bold)
 
 `"transform"` can be one of:
 

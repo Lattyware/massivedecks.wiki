@@ -7,6 +7,8 @@ There are trade-offs to both, but the biggest difference is that with database b
 
 Please note that you will need PostgreSQL 12 or newer. If you are using docker to deploy, the `postgres:12` image should do the job well, and Heroku support 12 on their PostgreSQL service.
 
+If you would like to customise the built-in decks or enable/disable sources of decks, please see the [the built-in decks page](https://github.com/Lattyware/massivedecks/wiki/Built-In-Decks).
+
 # Application
 
 ## Docker

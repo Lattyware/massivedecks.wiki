@@ -1,5 +1,9 @@
 # Built-In Decks
 
+## Many Decks
+
+You can download decks you created from [Many Decks](https://decks.rereadgames.com/) using the download button on the deck edit page, these are in the right format to use as built-in decks.
+
 ## Make Decks
 
 The simplest way to make and edit decks is using [Make Decks](https://github.com/Lattyware/makedecks), a sister project editor.

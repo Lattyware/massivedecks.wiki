@@ -6,7 +6,7 @@ You can download decks you created from [Many Decks](https://decks.rereadgames.c
 
 ## Make Decks
 
-The simplest way to make and edit decks is using [Make Decks](https://github.com/Lattyware/makedecks), a sister project editor.
+The simplest way to make and edit decks without using Many Decks is using [Make Decks](https://github.com/Lattyware/makedecks), a sister editor project. Note that in general, Many Decks' editor is much easier to use, and probably preferable for most people.
 
 ## Format
 

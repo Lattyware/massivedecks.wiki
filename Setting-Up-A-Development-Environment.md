@@ -6,7 +6,7 @@ This means the installing Node 13 should be all you need to get going. After tha
 
 # Getting Running
 
-The first thing to do will be to [fork this repository](https://help.github.com/articles/fork-a-repo/) and clone your new fork to your local system. Please note active development is currently in the `v2` branch, not in `master`.
+The first thing to do will be to [fork this repository](https://help.github.com/articles/fork-a-repo/) and clone your new fork to your local system.
 
 You can then run `npm run dev` in the `server` directory, and likewise `npm run dev` in the client directory. This will start the two components in development mode. You can now make changes to the source in your favourite editor and they will automatically react to changes. By default, you can visit `http://localhost:8080/` to see the game running.
 

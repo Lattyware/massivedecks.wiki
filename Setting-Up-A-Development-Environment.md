@@ -10,6 +10,6 @@ The first thing to do will be to [fork this repository](https://help.github.com/
 
 If you want to use Docker (which is recommended for security and ensuring your environment matches the project's) you can use `npm run docker:dev` to run the development tooling inside docker. If you want to do it directly on your machine, just use `npm run dev`. 
 
-You can run that command in the `server` directory, and likewise in the client directory. This will start the two components in development mode. You can now make changes to the source in your favourite editor and they will automatically react to changes. By default, you can visit `http://localhost:8080/` to see the game running.
+You can run that command in the `server` directory, and likewise in the `client` directory. This will start the two components in development mode. You can now make changes to the source in your favourite editor and they will automatically react to changes. By default, you can visit `http://localhost:8080/` to see the game running.
 
 You should now be up and running with a development environment for Massive Decks. If anything has gone wrong, check [the troubleshooting page](https://github.com/Lattyware/massivedecks/wiki/Troubleshooting).
